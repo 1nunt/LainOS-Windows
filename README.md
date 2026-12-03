@@ -8,7 +8,7 @@ This repository contains the configuration files and setup scripts used by the o
 
 Open **Command Prompt (CMD)** and paste this one line:
 
-    curl.exe -L "https://github.com/unfair1k/LainOS-Windows/archive/refs/heads/main.zip" -o "%TEMP%\LainOS-Windows.zip" && if exist "%TEMP%\LainOS-Windows-main" rmdir /s /q "%TEMP%\LainOS-Windows-main" && tar.exe -xf "%TEMP%\LainOS-Windows.zip" -C "%TEMP%" && call "%TEMP%\LainOS-Windows-main\install.cmd"
+    curl.exe -L "https://github.com/1nunt/LainOS-Windows/archive/refs/heads/main.zip" -o "%TEMP%\LainOS-Windows.zip" && if exist "%TEMP%\LainOS-Windows-main" rmdir /s /q "%TEMP%\LainOS-Windows-main" && tar.exe -xf "%TEMP%\LainOS-Windows.zip" -C "%TEMP%" && call "%TEMP%\LainOS-Windows-main\install.cmd"
 
 The ZIP is downloaded from this public repository, extracted into your temporary folder, and the CMD installer starts. No Git installation or manual file editing is required. The installer uses PowerShell internally to safely copy configuration files and run WinGet; the user-facing launch is through CMD.
 
