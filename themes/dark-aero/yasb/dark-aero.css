@@ -1,0 +1,49 @@
+/* LAINOS DARK AERO - reversible user theme */
+:root {
+    --background: rgba(13, 22, 35, 0.91);
+    --background2: rgba(30, 51, 73, 0.80);
+    --accent: var(--aero-accent-soft);
+    --text: #e1f1ff;
+    --accentText: #f0f9ff;
+    --hover: rgba(124, 197, 235, 0.20);
+    --mutedBG: rgba(88, 130, 170, 0.20);
+    --border: var(--aero-accent);
+    --subtext: #9cb6d0;
+    --accentHover: var(--aero-accent-pale);
+    --audio: var(--aero-accent-soft);
+    --backgroundDark: rgba(13, 22, 35, 0.91);
+    --background2Dark: rgba(30, 51, 73, 0.80);
+    --accentDark: var(--aero-accent-soft);
+    --textDark: #e1f1ff;
+    --accentTextDark: #f0f9ff;
+    --hoverDark: rgba(124, 197, 235, 0.20);
+    --mutedBGDark: rgba(88, 130, 170, 0.20);
+    --borderDark: var(--aero-accent);
+    --subtextDark: #9cb6d0;
+    --accentHoverDark: var(--aero-accent-pale);
+    --audioDark: var(--aero-accent-soft);
+}
+.yasb-bar, .dark.yasb-bar {
+    background-color: qlineargradient(x1:0,y1:0,x2:0,y2:1,stop:0 rgba(57,77,99,238),stop:0.45 rgba(27,41,58,230),stop:0.48 rgba(9,16,27,233),stop:1 rgba(22,37,55,231));
+    border-top: 1px solid rgba(192,224,255,125);
+    border-bottom: 1px solid var(--aero-accent);
+    padding: 0 12px;
+}
+.yasb-bar *, .dark.yasb-bar * { color: #e1f1ff; }
+.yasb-bar .widget:hover, .dark.yasb-bar .widget:hover {
+    background-color: qlineargradient(x1:0,y1:0,x2:0,y2:1,stop:0 rgba(143,193,225,105),stop:0.48 rgba(87,135,184,85),stop:0.5 rgba(19,42,66,180),stop:1 rgba(59,99,134,150));
+    border-radius: 5px;
+}
+.glazewm-workspaces .ws-btn, .glazewm-workspaces .ws-btn.empty { color: #91aabd; border: 1px solid transparent; }
+.glazewm-workspaces .ws-btn.populated { color: #cee8ff; }
+.glazewm-workspaces .ws-btn.active_empty, .glazewm-workspaces .ws-btn.active_populated, .glazewm-workspaces .ws-btn.focused_empty, .glazewm-workspaces .ws-btn.focused_populated {
+    color: #f0faff; border: 1px solid var(--aero-accent-soft);
+    background-color: qlineargradient(x1:0,y1:0,x2:0,y2:1,stop:0 #567996,stop:0.48 #344e68,stop:0.5 #152b40,stop:1 #335d7c);
+}
+.taskbar-widget .app-container.foreground, .dark .taskbar-widget .app-container.foreground {
+    background-color: qlineargradient(x1:0,y1:0,x2:0,y2:1,stop:0 rgba(116,168,202,155),stop:0.48 rgba(55,91,127,155),stop:0.5 rgba(15,31,51,180),stop:1 rgba(49,92,132,180));
+    border: 1px solid var(--aero-accent-soft);
+    border-radius: 5px;
+}
+.taskbar-widget .app-container:hover, .dark .taskbar-widget .app-container:hover { background-color: rgba(112,175,211,65); border-radius: 5px; }
+.tooltip, .dark.tooltip, .context-menu, .dark.context-menu { background-color: #132536; border: 1px solid var(--aero-accent); color: #e1f1ff; }
