@@ -1,0 +1,82 @@
+/* LAINOS OBSIDIAN GLASS - reversible user theme */
+:root {
+ --background: rgba(12,12,14,0.94);
+ --background2: rgba(40,41,44,0.92);
+ --backgroundDark: rgba(12,12,14,0.94);
+ --background2Dark: rgba(40,41,44,0.92);
+ --text: #eceef1;
+ --textDark: #eceef1;
+ --accent: #d6dbe1;
+ --accentDark: #d6dbe1;
+ --accentText: #f8f8fa;
+ --accentTextDark: #f8f8fa;
+ --subtext: #a7abb1;
+ --subtextDark: #a7abb1;
+ --border: #747980;
+ --borderDark: #747980;
+ --hover: rgba(223,230,239,0.15);
+ --hoverDark: rgba(223,230,239,0.15);
+ --mutedBG: rgba(145,150,158,0.12);
+ --mutedBGDark: rgba(145,150,158,0.12);
+ --accentHover: #f2f4f6;
+ --accentHoverDark: #f2f4f6;
+ --audio: #c2c8ce;
+ --audioDark: #c2c8ce;
+ --fontSize: 12px;
+ --fontWeight: 500;
+ --border-radius: 9px;
+ --border-radius2: 5px;
+ --border-radius3: 7px;
+}
+/* Black piano glass: narrow specular edge, reflection and polished base. */
+.yasb-bar, .dark.yasb-bar {
+ background-color: qlineargradient(x1:0,y1:0,x2:0,y2:1,stop:0 #62666c,stop:0.035 #34363a,stop:0.43 #242529,stop:0.46 #08090a,stop:0.88 #151619,stop:1 #3c3e43);
+ border-top: 1px solid #afb4bd;
+ border-bottom: 1px solid #5f636b;
+ padding: 0 12px;
+}
+.yasb-bar *, .dark.yasb-bar * {color:#e7e9ed;}
+.yasb-bar .widget, .dark.yasb-bar .widget {padding-left:6px;padding-right:6px;border:1px solid transparent;}
+.yasb-bar .widget:hover, .dark.yasb-bar .widget:hover,
+.glazewm-workspaces .ws-btn:hover {
+ background-color: qlineargradient(x1:0,y1:0,x2:0,y2:1,stop:0 #65696f,stop:0.46 #393c41,stop:0.48 #17181a,stop:1 #414449);
+ border:1px solid #747980;border-radius:6px;color:#ffffff;
+}
+.glazewm-workspaces .ws-btn, .glazewm-workspaces .ws-btn.empty {color:#858a91;border:1px solid transparent;padding:4px 9px;}
+.glazewm-workspaces .ws-btn.populated {color:#c2c6cc;}
+.glazewm-workspaces .ws-btn.active_empty,.glazewm-workspaces .ws-btn.active_populated,.glazewm-workspaces .ws-btn.focused_empty,.glazewm-workspaces .ws-btn.focused_populated,
+.taskbar-widget .app-container.foreground,.dark .taskbar-widget .app-container.foreground {
+ background-color: qlineargradient(x1:0,y1:0,x2:0,y2:1,stop:0 #848990,stop:0.43 #42464b,stop:0.46 #151619,stop:1 #484c52);
+ border:1px solid #c1c7cf;border-radius:5px;color:#ffffff;
+}
+.taskbar-widget .app-container,.dark .taskbar-widget .app-container {border:1px solid transparent;border-radius:5px;}
+.taskbar-widget .app-container:hover,.dark .taskbar-widget .app-container:hover {background-color:#35383d;border:1px solid #888d94;}
+/* Smoked glass popups. Keep original widget geometry and behavior. */
+.tooltip,.dark.tooltip,.context-menu,.dark.context-menu,.audio-menu,.media-menu,.control-center-menu,.systray-popup,.taskbar-preview,.cpu-popup,.memory-popup,.quick-launch-popup .container {
+ background-color: qlineargradient(x1:0,y1:0,x2:0,y2:1,stop:0 rgba(49,51,55,244),stop:0.15 rgba(27,29,32,244),stop:0.48 rgba(10,11,13,244),stop:1 rgba(28,30,34,244));
+ border:1px solid #858a91;border-radius:9px;color:#ecedf0;
+}
+.quick-launch-popup .search {
+ background-color:qlineargradient(x1:0,y1:0,x2:0,y2:1,stop:0 #08090b,stop:0.75 #1b1d20,stop:1 #303238);
+ border:1px solid #777d86;border-radius:8px;
+}
+.quick-launch-popup .search .search-input {color:#f2f4f7;background-color:transparent;}
+.quick-launch-popup .results-list-view {background-color:transparent;color:#e2e4e8;}
+.quick-launch-popup .results-list-view::item:selected,.quick-launch-popup .results-list-view::item:hover {
+ background-color:qlineargradient(x1:0,y1:0,x2:0,y2:1,stop:0 #555960,stop:0.46 #303238,stop:0.48 #151619,stop:1 #393c42);
+ border:1px solid #878c93;border-radius:5px;
+}
+/* Chrome media controls inspired by WMP11, not copied assets. */
+.media-menu .btn,.control-center-menu .section.media .button {
+ background-color:qlineargradient(x1:0,y1:0,x2:0,y2:1,stop:0 #d4d8df,stop:0.16 #7e858d,stop:0.46 #4e535a,stop:0.48 #202226,stop:0.85 #52575e,stop:1 #a9afb7);
+ border:1px solid #b9bec6;border-radius:12px;color:#ffffff;
+}
+.media-menu .btn.play {border-radius:17px;border:1px solid #e1e5e9;}
+.media-menu .btn:hover {background-color:#737980;border-color:#f3f4f6;}
+.media-menu .btn.disabled {background-color:#26282c;border-color:#55585e;color:#777d83;}
+.media-menu .progress-slider::groove {background-color:#090a0c;border:1px solid #5c6067;border-radius:3px;}
+.media-menu .progress-slider::sub-page {background-color:#c0c5cc;border-radius:3px;}
+.control-center-menu .section.system-controls .button,.control-center-menu .section.quick-actions .button .icon {
+ background-color:qlineargradient(x1:0,y1:0,x2:0,y2:1,stop:0 #565a61,stop:0.45 #32353a,stop:0.47 #191a1d,stop:1 #404348);
+ border:1px solid #787d85;border-radius:7px;color:#f3f4f6;
+}
