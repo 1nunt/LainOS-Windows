@@ -1,6 +1,6 @@
 # Obsidian Glass — opções aguardando aprovação
 
-Nenhuma opção visual foi aprovada nesta lista. A preferência geral é Obsidian Glass. Apresentar uma prévia antes de aplicar novas mudanças visuais.
+Preferência geral: Obsidian Glass. Escolhas registradas em 14/12/2026: I1 (Black Glass) para os ícones do YASB; W3 (Glasses) para teste visual dos widgets; B3 (Sony Obsidian) como referência provisória para Vivaldi, não como design final aprovado. Apresentar prévias antes de aplicar. Tamanho dos ícones e sons ainda não escolhidos. Não substituir DLLs nem instalar icon pack invasivo sem validação.
 
 ## Ícones da taskbar
 - I1 — Black Glass: https://uxthemepatcher.com/black-glass-iconpack-7tsp/
